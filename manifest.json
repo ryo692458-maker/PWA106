@@ -1,0 +1,22 @@
+{
+  "name": "競輪AI KAI-X (Ult-Ver.6.3 Master)",
+  "short_name": "KAI-X Master",
+  "description": "競輪予想AI グレード別配当傾向分析ツール",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#f1f5f9",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
